@@ -6,13 +6,13 @@ Farm books for your whole team: land leases, daily wages, expenses and investor 
 
 ## Download
 
-**[Download AcreLedger 0.1.0 (APK)](https://github.com/remigiusv/acreledger/releases/latest/download/AcreLedger.apk)** · [all releases](https://github.com/remigiusv/acreledger/releases)
+**[Download the latest AcreLedger (APK)](https://github.com/remigiusv/acreledger/releases/latest/download/AcreLedger.apk)** · [all releases](https://github.com/remigiusv/acreledger/releases)
 
 This is an early test build, installed directly rather than from Google Play.
 
 1. Open the download link on your Android phone (Android 9 or newer).
 2. Open the downloaded file. If Android asks, allow your browser or Files app to **install unknown apps**, then tap **Install**.
-3. Open AcreLedger and sign in with your email. Tap the sign-in link in the email on the same phone.
+3. Open AcreLedger and tap **Continue with Google**, or sign in with your email and tap the sign-in link in the email on the same phone.
 
 If you later install AcreLedger from Google Play, uninstall this build first.
 
