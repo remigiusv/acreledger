@@ -25,6 +25,9 @@ If you later install AcreLedger from Google Play, uninstall this build first.
 - **Organizations:** set up your company (Pvt Ltd, LLP, partnership, FPO) and invite people by email as admin, member or viewer.
 - **Assets and investor groups:** give a tractor, machine, land or property its own group of investors; its costs and earnings are split only across them.
 - **Investors:** contributions, payouts and each partner's asset holdings. Shares are worked out from what each partner puts in.
+- **Operation commission:** the operation manager's % of the season's profit comes off before the partners split the rest.
+- **Agreements:** attach lease deeds, investment agreements and asset papers (PDF or photo); only your organization can open them.
+- **Edit leases:** correct a lease's landowner, acres, crop, rent and due date; paid and due update with it.
 
 <p>
   <img src="images/1-ledger.png" width="30%" alt="Ledger">
