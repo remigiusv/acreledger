@@ -18,11 +18,13 @@ If you later install AcreLedger from Google Play, uninstall this build first.
 
 ## What it does
 
-- **Ledger:** cash flow, expenses against budget, lease accounts and daily wages for a season.
+- **Ledger:** cash flow, expenses against budget, leased land and rent, income and daily wages for a season. Money in shows green, money out red.
+- **Income:** crop sales, subsidies, insurance claims and equipment hire, each with its source.
 - **Expense agent:** say or type "Paid 2000 for tractor diesel" and it fills in the entry for you.
+- **Asset trips:** "Tractor on rent, got 1000, 500 diesel and 300 for driver" records the rent, fuel and driver pay in one go.
 - **Organizations:** set up your company (Pvt Ltd, LLP, partnership, FPO) and invite people by email as admin, member or viewer.
 - **Assets and investor groups:** give a tractor, machine, land or property its own group of investors; its costs and earnings are split only across them.
-- **Investors:** shares, contributions, payouts and each partner's asset holdings.
+- **Investors:** contributions, payouts and each partner's asset holdings. Shares are worked out from what each partner puts in.
 
 <p>
   <img src="images/1-ledger.png" width="30%" alt="Ledger">
