@@ -27,7 +27,9 @@ If you later install AcreLedger from Google Play, uninstall this build first.
 - **Investors:** contributions, payouts and each partner's asset holdings. Shares are worked out from what each partner puts in.
 - **Operation commission:** the operation manager's % of the season's profit comes off before the partners split the rest.
 - **Agreements:** attach lease deeds, investment agreements and asset papers (PDF or photo); only your organization can open them.
-- **Edit leases:** correct a lease's landowner, acres, crop, rent and due date; paid and due update with it.
+- **Edit leases:** correct a lease's landowner, acres, crop, rent and due date; paid and due update with it. Rent already paid can be recorded when the lease is added.
+- **All entries and corrections:** every entry of the season in one timeline; tap one to correct its amount or delete it, with the change kept in the audit trail.
+- **Seasons:** close a season (it becomes read-only with its audit trail kept) and start the next with the same partners, assets and leased land.
 
 <p>
   <img src="images/1-ledger.png" width="30%" alt="Ledger">
