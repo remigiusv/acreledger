@@ -18,7 +18,11 @@ If you later install AcreLedger from Google Play, uninstall this build first.
 
 ## What it does
 
-- **Ledger:** cash flow, expenses against budget, leased land and rent, income and daily wages for a season. Money in shows green, money out red.
+- **Net cash:** what partners put in, less capital spending (land rent, purchases), less operating spending (labour, fuel, fertilizer, repairs), plus income: what is left now.
+- **Spending by category:** for the season, a month or any dates; tap a category to list everything in it.
+- **Who bears the cost:** common costs split by partner share, and a tractor's repairs only across the group that owns it.
+- **Import expenses:** bring in an Excel or CSV file you already keep, match its columns, check, and import. An import can be undone.
+- **Ledger:** expenses against budget, leased land and rent, income and daily wages for a season. Money in shows green, money out red.
 - **Income:** crop sales, subsidies, insurance claims and equipment hire, each with its source.
 - **Expense agent:** say or type "Paid 2000 for tractor diesel" and it fills in the entry for you.
 - **Asset trips:** "Tractor on rent, got 1000, 500 diesel and 300 for driver" records the rent, fuel and driver pay in one go.
@@ -28,7 +32,7 @@ If you later install AcreLedger from Google Play, uninstall this build first.
 - **Operation commission:** the operation manager's % of the season's profit comes off before the partners split the rest.
 - **Agreements:** attach lease deeds, investment agreements and asset papers (PDF or photo); only your organization can open them.
 - **Edit leases:** correct a lease's landowner, acres, crop, rent and due date; paid and due update with it. Rent already paid can be recorded when the lease is added.
-- **All entries and corrections:** every entry of the season in one timeline; tap one to correct its amount or delete it, with the change kept in the audit trail.
+- **All entries and corrections:** every entry of the season in one timeline; tap one to correct its amount, date or category, or delete it, with the change kept in the audit trail.
 - **Seasons:** close a season (it becomes read-only with its audit trail kept) and start the next with the same partners, assets and leased land.
 
 <p>
